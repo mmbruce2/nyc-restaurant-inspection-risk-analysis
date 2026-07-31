@@ -1,0 +1,35 @@
+{
+  "analysis_window": {
+    "end": "2026-06-21",
+    "start": "2023-06-21"
+  },
+  "counts": {
+    "active_restaurant_ids_with_scored_event": 27057,
+    "retained_citation_rows": 241212,
+    "scored_inspection_events": 67777,
+    "source_rows_observed": 294843
+  },
+  "dataset_id": "43nn-pn8j",
+  "dataset_url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+  "metrics": {
+    "average_critical_count": 1.88,
+    "average_score": 18.25,
+    "average_violation_count": 3.37,
+    "median_score": 13.0,
+    "score_13_or_lower_rate": 0.5919,
+    "score_28_plus_rate": 0.1902
+  },
+  "record_timestamp_max": "2026-06-23 06:00:17",
+  "source_parts": [
+    {
+      "rows_excluding_header": 200000,
+      "sha256": "f140f6cd3516137e1113f29a58170cf04859c7ef41c2836253fa5a536f263cb8"
+    },
+    {
+      "rows_excluding_header": 94843,
+      "sha256": "c6ad0ade6ff4d27b161757730c0d7cc716392c1bdbe701b9c560d98d4b99d3de"
+    }
+  ],
+  "truth_boundary": "Dated aggregate evidence from an active-establishment snapshot; descriptive, not causal or prospective."
+}
+

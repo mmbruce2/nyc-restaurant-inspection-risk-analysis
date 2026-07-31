@@ -1,0 +1,17 @@
+borough,score_band,inspection_events,share_within_borough
+Bronx,0-13,3768,0.583734
+Bronx,14-27,1615,0.250194
+Bronx,28+,1072,0.166073
+Brooklyn,0-13,10464,0.599622
+Brooklyn,14-27,3589,0.205662
+Brooklyn,28+,3398,0.194717
+Manhattan,0-13,15667,0.614103
+Manhattan,14-27,5334,0.209078
+Manhattan,28+,4511,0.176819
+Queens,0-13,8859,0.553653
+Queens,14-27,3587,0.224173
+Queens,28+,3555,0.222174
+Staten Island,0-13,1361,0.577184
+Staten Island,14-27,641,0.271841
+Staten Island,28+,356,0.150975
+

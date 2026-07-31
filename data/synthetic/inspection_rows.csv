@@ -1,0 +1,13 @@
+camis,dba,boro,zipcode,cuisine_description,inspection_date,action,violation_code,violation_description,critical_flag,score,grade,record_date,inspection_type,latitude,longitude
+90000001,DEMO BRONX CAFE,Bronx,10001,Demo Cuisine A,2026-06-21T00:00:00.000,Violations cited,02B,Synthetic critical citation,Critical,30,,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.0,-73.0
+90000001,DEMO BRONX CAFE,Bronx,10001,Demo Cuisine A,2026-06-21T00:00:00.000,Violations cited,10F,Synthetic noncritical citation,Not Critical,30,,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.0,-73.0
+90000001,DEMO BRONX CAFE,Bronx,10001,Demo Cuisine A,2026-06-21T00:00:00.000,Violations cited,10F,Synthetic noncritical citation,Not Critical,30,,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.0,-73.0
+90000001,DEMO BRONX CAFE,Bronx,10001,Demo Cuisine A,2026-06-30T00:00:00.000,Violations cited,10F,Synthetic noncritical citation,Not Critical,12,A,2026-07-01T06:00:00.000,Cycle Inspection / Re-inspection,40.0,-73.0
+90000002,DEMO BROOKLYN CAFE,Brooklyn,10002,Demo Cuisine B,2024-01-15T00:00:00.000,No violations recorded,,,Not Applicable,8,A,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.1,-73.1
+90000002,DEMO BROOKLYN CAFE,Brooklyn,10002,Demo Cuisine B,2025-01-15T00:00:00.000,Violations cited,02B,Synthetic critical citation,Critical,28,,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.1,-73.1
+90000002,DEMO BROOKLYN CAFE,Brooklyn,10002,Demo Cuisine B,2025-01-15T00:00:00.000,Violations cited,04L,Second synthetic critical citation,Critical,28,,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.1,-73.1
+90000003,DEMO OLD CAFE,Queens,10003,Demo Cuisine C,2023-06-29T00:00:00.000,Violations cited,10F,Outside trailing window,Not Critical,15,,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.2,-73.2
+90000004,DEMO INVALID BOROUGH,0,10004,Demo Cuisine D,2026-05-01T00:00:00.000,Violations cited,10F,Invalid borough row,Not Critical,18,,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.3,-73.3
+90000005,DEMO NOT INSPECTED,Manhattan,10005,Demo Cuisine E,1900-01-01T00:00:00.000,Not yet inspected,,,Not Applicable,,,2026-07-01T06:00:00.000,,40.4,-73.4
+90000006,DEMO MISSING SCORE,Queens,10006,Demo Cuisine F,2026-05-15T00:00:00.000,Violations cited,10F,Missing score event,Not Critical,,,2026-07-01T06:00:00.000,Cycle Inspection / Initial Inspection,40.5,-73.5
+
